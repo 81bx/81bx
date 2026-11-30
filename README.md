@@ -23,5 +23,5 @@ https://81bx.github.io
 | Component | Version/Types | Check Command |
 |-----------|---------|---------------|
 | **OS** | [NRPM Linux](https://github.com/81bx/NRPM-Linux) | `fastfetch` |
-| **Init** | s(oy)stemd | `fastfetch` |
+| **Init** | s(o)ystemd | `fastfetch` |
 | **Architecture** | x86_64 | `fastfetch` |
