@@ -22,6 +22,6 @@ https://81bx.github.io
 
 | Component | Version/Types | Check Command |
 |-----------|---------|---------------|
-| **OS** | openSUSE Tumbleweed | `fastfetch` |
-| **Init** | s(o)ystemd | `fastfetch` |
+| **OS** | Gentoo | `fastfetch` |
+| **Init** | OpenRC | `fastfetch` |
 | **Architecture** | x86_64 | `fastfetch` |
