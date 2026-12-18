@@ -22,6 +22,6 @@ https://81bx.github.io
 
 | Component | Version/Types | Check Command |
 |-----------|---------|---------------|
-| **OS** | Gentoo | `fastfetch` |
-| **Init** | OpenRC | `fastfetch` |
+  | **OS** | [NRPM Linux](https://github.com/81bx/NRPM-Linux) | `fastfetch` |
+| **Init** | s(o)ystemd | `fastfetch` |
 | **Architecture** | x86_64 | `fastfetch` |
